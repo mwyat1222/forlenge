@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forlenge — Eat for Longevity</title>
+    <meta name="description" content="Discover the UK's healthiest restaurants, scan food for longevity scores, and unlock AI-powered nutrition coaching.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0f0f12;
+            color: #e5e7eb;
+            line-height: 1.6;
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 0 24px; }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 80px 0 60px;
+        }
+        .hero-icon {
+            width: 80px;
+            height: 80px;
+            background: rgba(34,197,94,0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 24px;
+            font-size: 36px;
+        }
+        h1 {
+            font-size: 42px;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+        h1 span { color: #22c55e; }
+        .tagline {
+            font-size: 18px;
+            color: #9ca3af;
+            margin-bottom: 32px;
+        }
+        .badge {
+            display: inline-block;
+            background: #22c55e;
+            color: #fff;
+            font-size: 14px;
+            font-weight: 600;
+            padding: 8px 20px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+        }
+        .app-store-btn {
+            display: inline-block;
+            margin-top: 16px;
+        }
+        .app-store-btn img {
+            height: 50px;
+        }
+
+        /* Features */
+        .features {
+            padding: 60px 0;
+        }
+        .features h2 {
+            font-size: 28px;
+            color: #fff;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+        .feature-card {
+            background: #1c1c20;
+            border-radius: 16px;
+            padding: 24px;
+        }
+        .feature-card .icon {
+            width: 44px;
+            height: 44px;
+            background: rgba(34,197,94,0.12);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            margin-bottom: 14px;
+        }
+        .feature-card h3 {
+            font-size: 16px;
+            color: #fff;
+            margin-bottom: 6px;
+        }
+        .feature-card p {
+            font-size: 14px;
+            color: #9ca3af;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid #262630;
+            padding: 40px 0;
+            text-align: center;
+            color: #6b7280;
+            font-size: 14px;
+        }
+        footer a {
+            color: #22c55e;
+            text-decoration: none;
+            margin: 0 12px;
+        }
+        footer a:hover { text-decoration: underline; }
+        .footer-links { margin-bottom: 16px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <section class="hero">
+            <div class="hero-icon">&#127807;</div>
+            <h1><span>Forlenge</span></h1>
+            <p class="tagline">Eat for Longevity. Discover the UK's healthiest restaurants, scan food for longevity scores, and take control of your health journey.</p>
+            <div class="badge">Free During Launch</div>
+        </section>
+
+        <section class="features">
+            <h2>Everything You Need</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">&#128205;</div>
+                    <h3>Discover Healthy Spots</h3>
+                    <p>Browse hundreds of curated healthy restaurants across the UK, rated by the community on healthiness, taste, and price.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">&#128248;</div>
+                    <h3>Longevity Lens</h3>
+                    <p>Scan barcodes, photograph meals, or snap menus. Score any food across 6 longevity pillars including inflammation and UPF risk.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">&#129504;</div>
+                    <h3>AI Nutrition Coach</h3>
+                    <p>Personalised restaurant recommendations based on your dietary profile, health goals, and preferences.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">&#129514;</div>
+                    <h3>Brain Training</h3>
+                    <p>Keep your mind sharp with cognitive games: Shape Match, Pattern Memory, and Number Speed challenges.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">&#127860;</div>
+                    <h3>Nutrition Hub</h3>
+                    <p>Meal plans, healthy recipes, fasting schedules, and a smart grocery list synced with Apple Health.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">&#128220;</div>
+                    <h3>Expert Content</h3>
+                    <p>Evidence-based articles from nutritionists, doctors, and longevity researchers sourced from BMJ and Harvard Medical School.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">&#128564;</div>
+                    <h3>Sleep Protocol</h3>
+                    <p>Optimise your sleep with science-backed tips and browse our curated Sleep Store for recommended products.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">&#128506;</div>
+                    <h3>UK Map</h3>
+                    <p>Explore the full UK map with clustered pins showing healthy spot density. Tap to discover and get directions.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-links">
+            <a href="support.html">Support</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+        </div>
+        <p>&copy; 2026 Forlenge. All rights reserved.</p>
+    </footer>
+</body>
+</html>
